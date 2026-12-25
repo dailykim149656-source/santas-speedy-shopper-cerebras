@@ -1,12 +1,12 @@
 # 실험 작업 자료
 
-해커톤 준비부터 공식 패치 검산, 제출, 경쟁 출품 분석까지 프로젝트 작업 폴더에 작성한 문서와 증빙을 담았다.
+해커톤 준비부터 공식 패치 검산, 제출까지 프로젝트 작업 폴더에 작성한 문서와 증빙을 담았다.
 
 - [공식 제출과 GitHub 재현 점검](<쇼핑 바운티 제출 영상 및 GitHub 재현 점검 - 2026-11-22.md>)
 - [D5027 실행 결과](<D5027 최종 실행 결과 - 2026-11-23.md>)
 - [실험 인수인계와 분석 자료](<TPS 분석 인수인계 - 2026-11-22.md>)
 - [Shopify 단일 호출 32회 최종 결과](<Shopify 선조회 단일 생성 실험 결과 - 2026-11-23.md>) · [32회 원격 증빙](../experiments/campaigns/shopify-all-attempts.csv)
-- [Shopify 단일 호출 분석과 실행 지시](<simethan 1504 TPS 출품 분석 - 2026-11-23.md>)
+- [Shopify 단일 호출 실험의 방법과 출처](../results/shopify-single-generation-2026-11-23/README.md)
 - [모델 속도 측정 도구](tps-bench/README.md)
 - [공식 제출글의 mean과 p90](<Discord 제출글 제목 - 1355 mean 1674 p90.jpg>)
 
